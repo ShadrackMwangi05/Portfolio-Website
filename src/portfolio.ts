@@ -1,9 +1,11 @@
+import profilePhoto from '../Shady_Profile.jpeg'
+
 // Add images to public/ and enter their paths here, e.g. /profile.webp.
 // Replace the sample projects and fill in URLs to activate their external links.
 export const profile = {
   name: 'Your Name',
   initials: 'YN',
-  photo: '/Shady_Profile.jpeg',
+  photo: profilePhoto,
   bio: 'I’m a software developer focused on turning complex problems into clean, practical solutions. My interests span object-oriented development in Java and C++, and building intuitive, responsive experiences for the web.',
   email: 'shadrackmwangi281@gmail.com',
   whatsapp: '0705481666',
