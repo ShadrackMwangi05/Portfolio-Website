@@ -1,0 +1,10 @@
+{
+  "description": "A responsive developer portfolio showcasing Java, C++ and web development skills, projects and contact options to help software developers present their work professionally.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
